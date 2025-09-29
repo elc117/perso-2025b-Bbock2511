@@ -1,1 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/7NMOLXjY)
+[Projeto personalizado](https://github.com/Bbock2511/no-mans-sky-api-scotty)
+
+Acabei criando o projeto em um repositório meu, espero que esteja tudo bem. Pretendo dar continuidade no projeto quando conseguir tempo de vez em quando.
